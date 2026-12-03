@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+[![@PhilMinecraft's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=PhilMinecraft&theme=3)](https://git-wrapped.com/2026/PhilMinecraft)
+
 <!--
 **PhilMinecraft/PhilMinecraft** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
